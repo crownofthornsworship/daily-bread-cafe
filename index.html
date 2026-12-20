@@ -59,4 +59,4 @@ function endDay(){game.day++;Object.values(foods).forEach(f=>{if(f.qty<90)f.qty=
 function drawStats(){$('#day').textContent=game.day;$('#hearts').textContent=game.hearts;$('#served').textContent=game.served}
 $('#serve').onclick=serve;$('#clear').onclick=()=>{game.selected=[];drawFoods();check()};$('#start').onclick=()=>{$('#welcome').classList.add('hidden');localStorage.setItem('dbc-started','1')};
 drawGuest();drawSupplies();drawStats();
-</script><script src="game-v2.js?v=2"></script><footer style="text-align:center;padding:12px;font:14px system-ui"><a style="color:inherit" href="https://venmo.com/u/MTA-7777" target="_blank" rel="noopener">⚡ Buy Mike a C4 · @MTA-7777</a></footer></body></html>
+</script><script src="game-v2.js?v=2.1"></script><footer style="text-align:center;padding:12px;font:14px system-ui"><a style="color:inherit" href="https://venmo.com/u/MTA-7777" target="_blank" rel="noopener">⚡ Buy Mike a C4 · @MTA-7777</a></footer></body></html>
